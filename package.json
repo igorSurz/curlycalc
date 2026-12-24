@@ -1,6 +1,6 @@
 {
 	"name": "curlycalc",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Safe {{ formulas }} inside text templates: decimal math, time zones, no eval",
 	"keywords": [
 		"formula",
@@ -13,6 +13,7 @@
 	],
 	"license": "MIT",
 	"author": "Igor Surzhko",
+	"homepage": "https://igorsurz.github.io/curlycalc/",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/igorSurz/curlycalc.git"
