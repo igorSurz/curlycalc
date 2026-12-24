@@ -1,0 +1,49 @@
+{
+	"name": "curlycalc",
+	"version": "0.1.0",
+	"description": "Safe {{ formulas }} inside text templates: decimal math, time zones, no eval",
+	"keywords": [
+		"formula",
+		"expression",
+		"template",
+		"decimal",
+		"timezone",
+		"no-eval",
+		"automation"
+	],
+	"license": "MIT",
+	"author": "Igor Surzhko",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/igorSurz/curlycalc.git"
+	},
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"engines": {
+		"node": ">=22.18"
+	},
+	"scripts": {
+		"build": "rm -rf dist && tsc -p tsconfig.build.json",
+		"typecheck": "tsc --noEmit",
+		"test": "node --test test/*.test.ts",
+		"prepare": "npm run build",
+		"prepublishOnly": "npm run typecheck && npm test"
+	},
+	"dependencies": {
+		"decimal.js": "^10.6.0",
+		"luxon": "^3.7.2"
+	},
+	"devDependencies": {
+		"@types/luxon": "^3.7.6",
+		"@types/node": "^22.20.8",
+		"typescript": "^7.1.2"
+	}
+}
