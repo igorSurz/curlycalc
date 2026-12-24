@@ -2,6 +2,8 @@
 
 Safe formulas inside `{{ }}` for text your users write: workflow builders, emails, documents, notifications.
 
+**[Try it in the browser](https://igorsurz.github.io/curlycalc/)**
+
 ```js
 import { createEngine } from 'curlycalc';
 

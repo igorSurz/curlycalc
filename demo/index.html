@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>curlycalc: formulas inside text templates</title>
+		<meta name="description" content="Try curlycalc in the browser: safe {{ formulas }} inside text templates." />
+		<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23116149'/><text x='16' y='22' font-family='monospace' font-size='18' font-weight='700' fill='white' text-anchor='middle'>{}</text></svg>" />
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<h1><span>{{</span>curlycalc<span>}}</span></h1>
+			<p>Safe formulas inside text your users write. Edit anything below.</p>
+			<nav>
+				<button id="install" type="button">npm install curlycalc</button>
+				<a href="https://github.com/igorSurz/curlycalc">GitHub</a>
+				<a href="https://github.com/igorSurz/curlycalc/blob/main/SPEC.md#functions">All functions</a>
+			</nav>
+		</header>
+		<main>
+			<div id="examples" role="group" aria-label="Examples"></div>
+			<section class="input">
+				<label for="template">Template</label>
+				<textarea id="template" spellcheck="false"></textarea>
+				<label for="data">Data (JSON)</label>
+				<textarea id="data" spellcheck="false"></textarea>
+			</section>
+			<section class="output">
+				<div class="bar">
+					<h2>Result</h2>
+					<label>Time zone <select id="timezone"></select></label>
+				</div>
+				<output id="result" for="template data timezone"></output>
+				<div id="error" role="status" hidden>
+					<p></p>
+					<pre></pre>
+				</div>
+			</section>
+		</main>
+		<script type="module" src="app.js"></script>
+	</body>
+</html>
