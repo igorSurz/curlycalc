@@ -21,13 +21,11 @@ engine.render(
 
 ## Install
 
-Not on npm yet, so install from GitHub:
-
 ```bash
-npm install --allow-git=root github:igorSurz/curlycalc
+npm install curlycalc
 ```
 
-npm 12 blocks git packages unless you pass `--allow-git`. Node 22.18 or newer, ESM.
+Node 22.18 or newer, ESM.
 
 ## Formulas
 
