@@ -36,7 +36,7 @@
 		"test": "node --test test/*.test.ts",
 		"prepare": "npm run build",
 		"prepublishOnly": "npm run typecheck && npm test",
-		"demo": "rm -rf site && mkdir site && cp demo/index.html demo/style.css site && esbuild demo/app.ts --bundle --minify --format=esm --outfile=site/app.js"
+		"demo": "rm -rf site && mkdir site && cp demo/index.html demo/style.css demo/preview.png site && esbuild demo/app.ts --bundle --minify --format=esm --outfile=site/app.js"
 	},
 	"dependencies": {
 		"decimal.js": "^10.6.0",
